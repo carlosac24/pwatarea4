@@ -6,8 +6,8 @@
    - Contraseña: `admin123`
 ### Segundo Acceso
 2. **Login como Usuario Normal:**
-   - Usuario: `carlosacarpio`
-   - Contraseña: `conejo123`
+   - Usuario: `jenifer.a.carpio`
+   - Contraseña: `user123`
 
 ## 📋 Descripción
 Sistema web completo de punto de venta y facturación desarrollado en PHP, MySQL, HTML5, CSS3 y JavaScript para la gestión integral de una papelería.
@@ -298,5 +298,6 @@ Todos los derechos reservados © 2024.
 ---
 
 **¡Sistema listo para usar!** 🎉
+
 
 Accede a `http://localhost/tarea4/login.php` y comienza a gestionar tu papelería de manera profesional.
